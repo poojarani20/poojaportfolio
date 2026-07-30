@@ -1,0 +1,98 @@
+.projects-section{
+    background:#000;
+    color:#fff;
+}
+
+.project-card{
+    background:rgba(177, 97, 97, 0.07);
+    border-radius:18px;
+    overflow:hidden;
+    transition:.4s;
+    backdrop-filter:blur(10px);
+    height:100%;
+    text-align: justify;
+    
+}
+.text-right a{color: #fff; text-decoration: none;}
+.text-right{text-align: center;     display: inline-block;
+    padding: 12px !important; margin-right: 20px; padding: 5px; background-color: transparent; border: 1px solid#333; color:#fff; font-weight: bold;}
+.listing-detail p.text-para{color: #fff;    font-size: 14px;
+    line-height: 30px;}
+.listing-detail p{color: #00d9ff;}
+.listing-detail li{font-size: 14px; line-height: 30px;}
+.listing-detail li::marker{font-size: 14px; color: #00d9ff;}
+.listing-detail{ margin: 0px 0px 0px 20px; border: 1px solid#333333; background-color: transparent; color: #fff; padding: 10px;}
+a.btn.btn-outline-info:hover{background-color: transparent; }
+.card.listing-detail.mt-lt{margin-left: 0px;
+    margin-right: 20px;}
+    .listing-detail .technologyy{color:#fff;}
+    .card-new{background-color: transparent; border: 1px solid#333; color: #0dcaf0; text-align: center; padding: 10px 0px;}
+a.btn.btn-outline-info {
+    width: 157px;
+    font-size: 14px;
+    border: 2px solid #333; color: #757370; font-weight: bold;    padding-bottom: 12px;
+}
+a.btn.btn-outline-info span{color: #fff; font-size: 14px;}
+.landing-page{width: 93%; margin-top: 50px;}
+.project-card p{padding: 0px 0px 0px 20px;}
+.project-card h2{padding: 0px 20px 0px 20px;}
+.project-card h2{margin-bottom: 20px;}
+p.prodn{margin-bottom: 0px; color: #38bdf8; font-weight: bold; text-transform: uppercase; font-size: 14px;}
+a.btn.btn-outline-info.ctm-entire{width: 100%; color:#00d9ff; font-weight: bold; font-size: 16px; }
+.project-image{
+    width:100%;
+    height:500px;
+    object-fit:cover;
+    transition:.4s;    padding: 20px;
+}
+
+/*.project-card:hover .project-image{
+    transform:scale(1.08);
+}*/
+
+.project-content{
+    padding:20px;
+}
+
+.project-content h4{
+    margin-bottom:15px;
+}
+
+.project-content p{
+    color:#CBD5E1;
+    min-height:70px;
+}
+
+.tech-list{
+    margin:20px 0;
+}
+
+.tech-list span{
+    display:inline-block;
+    background:#38BDF8;
+    color:#fff;
+    padding:6px 12px;
+    margin:5px;
+    border-radius:30px;
+    font-size:13px;
+}
+
+.project-buttons{
+    
+    justify-content:space-between;
+    gap:10px;
+}
+
+.project-buttons .btn{
+    flex:1;padding-left: 30px;
+    margin-left: 8px;
+    margin-top: 15px;
+}
+
+@media(max-width:768px){
+
+.project-buttons{
+    flex-direction:column;
+}
+
+}

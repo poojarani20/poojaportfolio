@@ -1,0 +1,108 @@
+.about-section {
+    background: #000;
+    color: white;
+    text-align: justify;
+}
+
+.section-title {
+    font-size: 42px;
+    font-weight: 700;
+    color: #fff;
+    text-align: justify;
+     display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.section-title span{color: #00d9ff;}
+.section-title::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #333; /* Line color */
+}
+.section-subtitle {
+    color: #cbd5e1;
+   
+    text-align: justify;
+}
+
+.about-section h3 {
+        font-size: 20px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.about-section p {
+    color: #cbd5e1;
+    line-height: 30px;
+    margin-bottom: 20px;
+}
+.connectme{margin-top: 30px;}
+.social-icn{margin-left: 30px;}
+.social-icn a{ background-color: #cb9f17; padding: 0px 5px 5px 5px; margin-left: 20px; color:#000;}
+.social-icn a:hover{background-color: #828282;}
+.connectme p{color:#00D9FF; font-weight: bold;}
+.iam{background-color: #1e1e1e; border: 1px solid#ccc; color:#38bdf8;
+    width: 40px;
+    height: 32px;
+    padding: 5px;
+    border-radius: 5px;
+    font-size: 18px;
+    text-align: center;
+    margin: 8px 10px 0px 0px; font-weight: bold;}
+    .bring-team{background-color: #00d9ff; padding: 0px 1px 5px 1px;}
+.about-card {
+    background: rgba(255,255,255,0.08);
+    border-radius: 10px;
+    padding: 10px; 
+    text-align: center;
+    transition: .4s;
+    backdrop-filter: blur(12px);
+}
+.btn-tech-new{background: rgba(255, 255, 255, 0.08); border: 1px solid#333; font-size: 15px; width: 100%;
+    border-radius: 40px; color:#fff;
+    padding: 10px 20px 10px 20px;
+    text-align: center;
+    transition: .4s;
+    backdrop-filter: blur(12px);}
+    .about-bg{background-color: #0b0b0b; padding: 20px 40px 10px 40px; border-radius: 20px 20px 0px 0px;}
+.about-bgg{background-color: #0b0b0b; padding: 0px 40px 40px 40px; border-radius: 0px 0px 20px 20px;}
+    .btn-tech-new:hover{border: 1px solid#3cb9f173;}
+.about-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,.3);
+}
+
+.about-icon {
+    font-size: 45px;
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+.about-card h4 {
+    font-size: 20px;
+    font-weight: bold;
+    color: #38bdf8;
+}
+
+.about-card p {
+    margin-top: 10px;
+    color: #d1d5db;font-size: 14px;
+    margin-bottom: 0px;
+}
+
+@media(max-width:991px){
+
+.about-section{
+text-align:center;
+}
+
+.about-card{
+margin-bottom:20px;
+}
+
+.section-title{
+font-size:34px;
+}
+
+}

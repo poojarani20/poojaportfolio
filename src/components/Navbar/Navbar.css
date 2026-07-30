@@ -1,0 +1,77 @@
+.custom-navbar {
+    position: fixed;
+    width: 100%;
+    z-index: 999;
+    padding: 18px 0;
+    transition: .4s;
+    background: transparent;
+}
+
+.sticky-nav{
+    background:#0f172a;
+    box-shadow:0 5px 20px rgba(0,0,0,.2);
+}
+
+.logo{
+    color:#fff;
+    font-size:30px;
+    font-weight:700;
+    text-decoration:none;
+}
+
+.logo span{
+    color:#38bdf8;
+}
+
+.nav-link{
+    color:#fff !important;
+    margin-left:25px;
+    position:relative;
+    transition:.3s;
+}
+.my_resume{border: 1px solid#cb9f17; background-color: #cb9f17; margin-left: 30px;}
+.my_resume a{color:#000; text-decoration: none;font-weight: bold;}
+.my_resume:hover{border: 1px solid#38bdf8; background-color: #38bdf8; margin-left: 30px;}
+.nav-link:hover{
+    color:#38bdf8 !important;
+}
+
+.nav-link::after{
+    content:'';
+    position:absolute;
+    width:0%;
+    left:0;
+    bottom:-5px;
+    height:2px;
+    background:#38bdf8;
+    transition:.3s;
+}
+
+.nav-link:hover::after{
+    width:100%;
+}
+
+.navbar-toggler{
+    color:#fff;
+    border:none;
+    font-size:28px;
+}
+
+.navbar-toggler:focus{
+    box-shadow:none;
+}
+
+@media(max-width:991px){
+
+.navbar-collapse{
+    background:#111827;
+    padding:20px;
+    margin-top:15px;
+    border-radius:10px;
+}
+
+.nav-link{
+    margin:12px 0;
+}
+
+}
