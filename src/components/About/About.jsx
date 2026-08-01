@@ -23,7 +23,7 @@ const About = () => {
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
         >
-          <h2 className="section-title mt-4">About<span>.</span> </h2>
+          <h2 className="section-title mt-4 mb-5">About<span>.</span> </h2>
           <p className="section-subtitle">
            <span className="iam"> I' </span>am —  a Frontend Developer with 6+ years of experience designing and building responsive, user-focused web applications using React.js, JavaScript (ES6+), HTML5, CSS3, Bootstrap, and modern frontend technologies. Experienced in developing reusable UI components, integrating REST APIs, optimizing application performance, and delivering clean, maintainable code. Skilled at transforming Figma and UI/UX designs into pixel-perfect, accessible, and cross-browser compatible interfaces. Passionate about creating fast, scalable, and engaging digital experiences while collaborating effectively with cross-functional teams in Agile environments. Committed to continuous learning and leveraging modern tools, including AI-assisted development workflows, to improve productivity and deliver high-quality web solutions.
           </p>
@@ -193,7 +193,7 @@ const About = () => {
  
   <a href="https://www.linkedin.com/in/poojarani20/" target="_blank" rel="noopener noreferrer">  <FaLinkedin /> </a>
  <a href="https://x.com/poojarani2020" target="_blank" rel="noopener noreferrer"><FaTwitter/></a>
-<a href="#"><FaGithub/></a>
+<a href="https://github.com/poojarani20" target="_blank" rel="noopener noreferrer"><FaGithub/></a>
   
    
    </span>

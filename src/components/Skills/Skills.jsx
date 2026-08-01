@@ -158,7 +158,7 @@ const Skills = () => {
           transition={{ duration: .8 }}
           viewport={{ once: true }}
         >
-          <h2 className="section-title mt-4"> Tech Stack <span>.</span> </h2>
+          <h2 className="section-title mt-4 mb-5"> Tech Stack <span>.</span> </h2>
 
           <p className="section-subtitle">
             The technologies I use daily to build fast, accessible, and production-ready <br></br>web applications — from interface engineering to backend integration <br></br>and AI-assisted workflows.

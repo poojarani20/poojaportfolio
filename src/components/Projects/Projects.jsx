@@ -45,7 +45,7 @@ const Projects = () => {
           transition={{ duration: .8 }}
           viewport={{ once: true }}
         >
-          <h2 className="section-title mt-4">Projects <span>.</span></h2>
+          <h2 className="section-title mt-4 mb-5">Projects <span>.</span></h2>
 
           <p className="section-subtitle">
            Real-world projects built with modern technologies, focused on performance, <br></br>scalability, and exceptional user experience.

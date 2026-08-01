@@ -114,8 +114,8 @@ const Footer = () => {
 
         <div className="container">
 
-          <p>
-            © 2026 Pooja Rani | Crafted with React & Passion.
+          <p div className="text-ftr">
+            © 2026 Pooja Rani. Crafted with Passion.
           </p>
 
           <button

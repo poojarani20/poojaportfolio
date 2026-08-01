@@ -25,7 +25,7 @@
 .contact-section textarea::placeholder{
     color:#94A3B8;
 }
-
+.text-ftr{font-size:13px; color:#726e6e;}
 .contact-section input:focus,
 .contact-section textarea:focus{
     background:#1E293B;
