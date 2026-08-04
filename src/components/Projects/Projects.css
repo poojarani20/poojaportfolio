@@ -19,11 +19,11 @@
 .listing-detail p.text-para{color: #fff;    font-size: 14px;
     line-height: 30px;}
 .listing-detail p{color: #00d9ff;}
-.listing-detail li{font-size: 14px; line-height: 30px;}
+.listing-detail li{font-size: 14px; line-height: 30px; padding-right:20px;}
 .listing-detail li::marker{font-size: 14px; color: #00d9ff;}
 .listing-detail{ margin: 0px 0px 0px 20px; border: 1px solid#333333; background-color: transparent; color: #fff; padding: 10px;}
 a.btn.btn-outline-info:hover{background-color: transparent; }
-.card.listing-detail.mt-lt{margin-left: 0px;
+.card.listing-detail.mt-lt{margin-left: 20px;
     margin-right: 20px;}
     .listing-detail .technologyy{color:#fff;}
     .card-new{background-color: transparent; border: 1px solid#333; color: #0dcaf0; text-align: center; padding: 10px 0px;}

@@ -74,7 +74,7 @@ const Projects = () => {
                 />
                 <div className="row">
                 <div className="col-lg-8 col-md-6 mb-4">
-<p className="prodn">Production · End-to-End Development</p>
+<p className="prodn mb-4">Production · End-to-End Development</p>
 <h2>Wiximart</h2>
 <p>WixiMart is a multi-category ecommerce marketplace where customers can explore and purchase products across a wide variety of segments, similar to large online retail platforms. </p>
 <p>I have independently Designed  a fully responsive e-commerce website similar to large online retail platforms featuring dynamic product listings, REST API integration, use wishing list, shopping cart functionality, and a seamless user experience using technologies Html, css, material UI, JavaScript, jquery, PHP, MySql.
@@ -216,7 +216,7 @@ const Projects = () => {
           transition={{ duration: .8 }}
           viewport={{ once: true }}
         >
-          <h2 className="section-title">Case Study <span>.</span></h2>
+          <h2 className="section-title mb-4">Case Study <span>.</span></h2>
 
           <p className="section-subtitle">
            A deep dive into my most complete production project — from<br></br> problem to deployment.
@@ -241,7 +241,7 @@ const Projects = () => {
 
   <div className="row">
     <div className="col-lg-8 col-md-6 mb-4">
-    <p className="prodn">Featured Production Build</p>
+    <p className="prodn mb-2">Featured Production Build</p>
 <h2>Wiximart</h2>
 </div>
 <div className="col-lg-4 col-md-6 mb-4">

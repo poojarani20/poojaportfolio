@@ -57,7 +57,7 @@ const Footer = () => {
                 </a>
 <br></br><br></br><br></br>
                 <a href="https://github.com/poojarani20" target="_blank" rel="noopener noreferrer">
-                  <FaGithub />poojarani20
+                  <FaGithub /> poojarani20
                 </a>
 
                <a href="resume.pdf" target="_blank" rel="noopener noreferrer">
